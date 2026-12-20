@@ -1,0 +1,2403 @@
+{
+  "_meta": {
+    "schemaVersion": 1,
+    "title": "Country-to-language mapping for the typographic globe",
+    "joinKey": "properties.ADM0_A3",
+    "languageSource": "languages.json",
+    "languageIdMeaning": "The id references an existing item in languages.json; do not duplicate or renumber language entries.",
+    "geographySource": "The supplied Natural Earth GeoJSON",
+    "selectionPolicy": "One selected language per geographic feature for the initial whole-country rendering. This is a rendering choice, not a claim that multilingual countries have only one language.",
+    "coverage": {
+      "geoJsonFeatures": 258,
+      "assignedFeatures": 249,
+      "unassignedFeatures": 9,
+      "unassignedGeoIds": [
+        "CNM",
+        "KAS",
+        "SPI",
+        "BRT",
+        "ATA",
+        "PGA",
+        "BJN",
+        "SER",
+        "SCR"
+      ]
+    },
+    "important": "The supplied languages.json contains phrases meaning 'I love you', not 'Good Morning'. The mapping only references language IDs; it does not validate or change phrase translations."
+  },
+  "features": {
+    "IDN": {
+      "name": "Indonesia",
+      "isoA3": "IDN",
+      "languageId": 94,
+      "language": "Indonesian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "MYS": {
+      "name": "Malaysia",
+      "isoA3": "MYS",
+      "languageId": 139,
+      "language": "Malay",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "CHL": {
+      "name": "Chile",
+      "isoA3": "CHL",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "BOL": {
+      "name": "Bolivia",
+      "isoA3": "BOL",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America",
+      "note": "Spanish is selected for whole-country rendering; Quechua and Aymara are also official and widely spoken."
+    },
+    "PER": {
+      "name": "Peru",
+      "isoA3": "PER",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "ARG": {
+      "name": "Argentina",
+      "isoA3": "ARG",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "ESB": {
+      "name": "Dhekelia Sovereign Base Area",
+      "isoA3": null,
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Asia"
+    },
+    "CYP": {
+      "name": "Cyprus",
+      "isoA3": "CYP",
+      "languageId": 77,
+      "language": "Greek",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia",
+      "note": "Greek is selected for the internationally recognized Republic of Cyprus; Turkish is also present on the island."
+    },
+    "IND": {
+      "name": "India",
+      "isoA3": "IND",
+      "languageId": 86,
+      "language": "Hindi",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia",
+      "note": "Hindi is selected for a single-language whole-country rendering; India is highly multilingual."
+    },
+    "CHN": {
+      "name": "China",
+      "isoA3": "CHN",
+      "languageId": 41,
+      "language": "Chinese (Simplified)",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Asia"
+    },
+    "ISR": {
+      "name": "Israel",
+      "isoA3": "ISR",
+      "languageId": 84,
+      "language": "Hebrew",
+      "assignment": "assigned",
+      "featureType": "Disputed",
+      "continent": "Asia"
+    },
+    "PSX": {
+      "name": "Palestine",
+      "isoA3": "PSE",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Indeterminate",
+      "continent": "Asia"
+    },
+    "LBN": {
+      "name": "Lebanon",
+      "isoA3": "LBN",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "ETH": {
+      "name": "Ethiopia",
+      "isoA3": "ETH",
+      "languageId": 8,
+      "language": "Amharic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "SDS": {
+      "name": "South Sudan",
+      "isoA3": "SSD",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "English is selected as the official language; many indigenous languages are widely spoken."
+    },
+    "SOM": {
+      "name": "Somalia",
+      "isoA3": "SOM",
+      "languageId": 202,
+      "language": "Somali",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "KEN": {
+      "name": "Kenya",
+      "isoA3": "KEN",
+      "languageId": 206,
+      "language": "Swahili",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "MWI": {
+      "name": "Malawi",
+      "isoA3": "MWI",
+      "languageId": 40,
+      "language": "Chichewa",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "TZA": {
+      "name": "United Republic of Tanzania",
+      "isoA3": "TZA",
+      "languageId": 206,
+      "language": "Swahili",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "SYR": {
+      "name": "Syria",
+      "isoA3": "SYR",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "SOL": {
+      "name": "Somaliland",
+      "isoA3": null,
+      "languageId": 202,
+      "language": "Somali",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "FRA": {
+      "name": "France",
+      "isoA3": "FRA",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Europe"
+    },
+    "SUR": {
+      "name": "Suriname",
+      "isoA3": "SUR",
+      "languageId": 56,
+      "language": "Dutch",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "GUY": {
+      "name": "Guyana",
+      "isoA3": "GUY",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "KOR": {
+      "name": "South Korea",
+      "isoA3": "KOR",
+      "languageId": 117,
+      "language": "Korean",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "PRK": {
+      "name": "North Korea",
+      "isoA3": "PRK",
+      "languageId": 117,
+      "language": "Korean",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "MAR": {
+      "name": "Morocco",
+      "isoA3": "MAR",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "SAH": {
+      "name": "Western Sahara",
+      "isoA3": "ESH",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Indeterminate",
+      "continent": "Africa",
+      "note": "Arabic is selected as a broad rendering choice for Western Sahara; Hassaniya Arabic and other languages are used."
+    },
+    "CRI": {
+      "name": "Costa Rica",
+      "isoA3": "CRI",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "NIC": {
+      "name": "Nicaragua",
+      "isoA3": "NIC",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "COG": {
+      "name": "Republic of the Congo",
+      "isoA3": "COG",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "COD": {
+      "name": "Democratic Republic of the Congo",
+      "isoA3": "COD",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "BTN": {
+      "name": "Bhutan",
+      "isoA3": "BTN",
+      "languageId": 58,
+      "language": "Dzongkha",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "UKR": {
+      "name": "Ukraine",
+      "isoA3": "UKR",
+      "languageId": 233,
+      "language": "Ukrainian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "BLR": {
+      "name": "Belarus",
+      "isoA3": "BLR",
+      "languageId": 25,
+      "language": "Belarusian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "NAM": {
+      "name": "Namibia",
+      "isoA3": "NAM",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "ZAF": {
+      "name": "South Africa",
+      "isoA3": "ZAF",
+      "languageId": 249,
+      "language": "Zulu",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Zulu is selected as the largest home-language group; South Africa has multiple official languages."
+    },
+    "MAF": {
+      "name": "Saint Martin",
+      "isoA3": "MAF",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "SXM": {
+      "name": "Sint Maarten",
+      "isoA3": "SXM",
+      "languageId": 56,
+      "language": "Dutch",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "North America",
+      "note": "Dutch is selected as an official language; English is also widely used."
+    },
+    "OMN": {
+      "name": "Oman",
+      "isoA3": "OMN",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "UZB": {
+      "name": "Uzbekistan",
+      "isoA3": "UZB",
+      "languageId": 236,
+      "language": "Uzbek",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "KAZ": {
+      "name": "Kazakhstan",
+      "isoA3": "KAZ",
+      "languageId": 107,
+      "language": "Kazakh",
+      "assignment": "assigned",
+      "featureType": "Sovereignty",
+      "continent": "Asia"
+    },
+    "TJK": {
+      "name": "Tajikistan",
+      "isoA3": "TJK",
+      "languageId": 210,
+      "language": "Tajik",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "LTU": {
+      "name": "Lithuania",
+      "isoA3": "LTU",
+      "languageId": 129,
+      "language": "Lithuanian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "BRA": {
+      "name": "Brazil",
+      "isoA3": "BRA",
+      "languageId": 173,
+      "language": "Portuguese (Brazil)",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "URY": {
+      "name": "Uruguay",
+      "isoA3": "URY",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "MNG": {
+      "name": "Mongolia",
+      "isoA3": "MNG",
+      "languageId": 154,
+      "language": "Mongolian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "RUS": {
+      "name": "Russia",
+      "isoA3": "RUS",
+      "languageId": 182,
+      "language": "Russian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "CZE": {
+      "name": "Czechia",
+      "isoA3": "CZE",
+      "languageId": 49,
+      "language": "Czech",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "DEU": {
+      "name": "Germany",
+      "isoA3": "DEU",
+      "languageId": 76,
+      "language": "German",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "EST": {
+      "name": "Estonia",
+      "isoA3": "EST",
+      "languageId": 61,
+      "language": "Estonian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "LVA": {
+      "name": "Latvia",
+      "isoA3": "LVA",
+      "languageId": 125,
+      "language": "Latvian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "NOR": {
+      "name": "Norway",
+      "isoA3": "NOR",
+      "languageId": 162,
+      "language": "Norwegian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "SWE": {
+      "name": "Sweden",
+      "isoA3": "SWE",
+      "languageId": 208,
+      "language": "Swedish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "FIN": {
+      "name": "Finland",
+      "isoA3": "FIN",
+      "languageId": 66,
+      "language": "Finnish",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Europe"
+    },
+    "VNM": {
+      "name": "Vietnam",
+      "isoA3": "VNM",
+      "languageId": 239,
+      "language": "Vietnamese",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "KHM": {
+      "name": "Cambodia",
+      "isoA3": "KHM",
+      "languageId": 109,
+      "language": "Khmer",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "LUX": {
+      "name": "Luxembourg",
+      "isoA3": "LUX",
+      "languageId": 133,
+      "language": "Luxembourgish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe",
+      "note": "Luxembourgish is selected; French and German are also official/administrative languages."
+    },
+    "ARE": {
+      "name": "United Arab Emirates",
+      "isoA3": "ARE",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "BEL": {
+      "name": "Belgium",
+      "isoA3": "BEL",
+      "languageId": 56,
+      "language": "Dutch",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe",
+      "note": "Dutch is selected as the largest language community; French and German are also official."
+    },
+    "GEO": {
+      "name": "Georgia",
+      "isoA3": "GEO",
+      "languageId": 75,
+      "language": "Georgian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "MKD": {
+      "name": "North Macedonia",
+      "isoA3": "MKD",
+      "languageId": 134,
+      "language": "Macedonian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "ALB": {
+      "name": "Albania",
+      "isoA3": "ALB",
+      "languageId": 6,
+      "language": "Albanian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "AZE": {
+      "name": "Azerbaijan",
+      "isoA3": "AZE",
+      "languageId": 15,
+      "language": "Azerbaijani",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "KOS": {
+      "name": "Kosovo",
+      "isoA3": null,
+      "languageId": 6,
+      "language": "Albanian",
+      "assignment": "assigned",
+      "featureType": "Disputed",
+      "continent": "Europe"
+    },
+    "TUR": {
+      "name": "Turkey",
+      "isoA3": "TUR",
+      "languageId": 228,
+      "language": "Turkish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "ESP": {
+      "name": "Spain",
+      "isoA3": "ESP",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "LAO": {
+      "name": "Laos",
+      "isoA3": "LAO",
+      "languageId": 122,
+      "language": "Lao",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "KGZ": {
+      "name": "Kyrgyzstan",
+      "isoA3": "KGZ",
+      "languageId": 121,
+      "language": "Kyrgyz",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "ARM": {
+      "name": "Armenia",
+      "isoA3": "ARM",
+      "languageId": 10,
+      "language": "Armenian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "DNK": {
+      "name": "Denmark",
+      "isoA3": "DNK",
+      "languageId": 50,
+      "language": "Danish",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Europe"
+    },
+    "LBY": {
+      "name": "Libya",
+      "isoA3": "LBY",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "TUN": {
+      "name": "Tunisia",
+      "isoA3": "TUN",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "ROU": {
+      "name": "Romania",
+      "isoA3": "ROU",
+      "languageId": 180,
+      "language": "Romanian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "HUN": {
+      "name": "Hungary",
+      "isoA3": "HUN",
+      "languageId": 88,
+      "language": "Hungarian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "SVK": {
+      "name": "Slovakia",
+      "isoA3": "SVK",
+      "languageId": 200,
+      "language": "Slovak",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "POL": {
+      "name": "Poland",
+      "isoA3": "POL",
+      "languageId": 172,
+      "language": "Polish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "IRL": {
+      "name": "Ireland",
+      "isoA3": "IRL",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe",
+      "note": "English is selected as the predominant everyday language; Irish is also an official language."
+    },
+    "GBR": {
+      "name": "United Kingdom",
+      "isoA3": "GBR",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Europe"
+    },
+    "GRC": {
+      "name": "Greece",
+      "isoA3": "GRC",
+      "languageId": 77,
+      "language": "Greek",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "ZMB": {
+      "name": "Zambia",
+      "isoA3": "ZMB",
+      "languageId": 26,
+      "language": "Bemba",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Bemba is selected as a widely used local lingua franca; English is the official language."
+    },
+    "SLE": {
+      "name": "Sierra Leone",
+      "isoA3": "SLE",
+      "languageId": 118,
+      "language": "Krio",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Krio is selected as a widely used lingua franca; English is the official language."
+    },
+    "GIN": {
+      "name": "Guinea",
+      "isoA3": "GIN",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "LBR": {
+      "name": "Liberia",
+      "isoA3": "LBR",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "CAF": {
+      "name": "Central African Republic",
+      "isoA3": "CAF",
+      "languageId": 185,
+      "language": "Sango",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Sango is selected as a national lingua franca; French is also official."
+    },
+    "SDN": {
+      "name": "Sudan",
+      "isoA3": "SDN",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "DJI": {
+      "name": "Djibouti",
+      "isoA3": "DJI",
+      "languageId": 202,
+      "language": "Somali",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Somali is selected as a widely used language; French and Arabic also have official status."
+    },
+    "ERI": {
+      "name": "Eritrea",
+      "isoA3": "ERI",
+      "languageId": 219,
+      "language": "Tigrinya",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "AUT": {
+      "name": "Austria",
+      "isoA3": "AUT",
+      "languageId": 76,
+      "language": "German",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "IRQ": {
+      "name": "Iraq",
+      "isoA3": "IRQ",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "ITA": {
+      "name": "Italy",
+      "isoA3": "ITA",
+      "languageId": 98,
+      "language": "Italian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "CHE": {
+      "name": "Switzerland",
+      "isoA3": "CHE",
+      "languageId": 76,
+      "language": "German",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe",
+      "note": "German is selected as the largest language community; French, Italian and Romansh are also official."
+    },
+    "IRN": {
+      "name": "Iran",
+      "isoA3": "IRN",
+      "languageId": 171,
+      "language": "Persian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "NLD": {
+      "name": "Netherlands",
+      "isoA3": "NLD",
+      "languageId": 56,
+      "language": "Dutch",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Europe"
+    },
+    "LIE": {
+      "name": "Liechtenstein",
+      "isoA3": "LIE",
+      "languageId": 76,
+      "language": "German",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "CIV": {
+      "name": "Ivory Coast",
+      "isoA3": "CIV",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "SRB": {
+      "name": "Republic of Serbia",
+      "isoA3": "SRB",
+      "languageId": 191,
+      "language": "Serbian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "MLI": {
+      "name": "Mali",
+      "isoA3": "MLI",
+      "languageId": 18,
+      "language": "Bambara",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Bambara is selected as a widely used lingua franca."
+    },
+    "SEN": {
+      "name": "Senegal",
+      "isoA3": "SEN",
+      "languageId": 242,
+      "language": "Wolof",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Wolof is selected as a widely used lingua franca; French is also used officially."
+    },
+    "NGA": {
+      "name": "Nigeria",
+      "isoA3": "NGA",
+      "languageId": 82,
+      "language": "Hausa",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Hausa is selected as a widely used lingua franca; English is the official language and many other major languages are spoken."
+    },
+    "BEN": {
+      "name": "Benin",
+      "isoA3": "BEN",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "AGO": {
+      "name": "Angola",
+      "isoA3": "AGO",
+      "languageId": 174,
+      "language": "Portuguese (Portugal)",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "HRV": {
+      "name": "Croatia",
+      "isoA3": "HRV",
+      "languageId": 48,
+      "language": "Croatian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "SVN": {
+      "name": "Slovenia",
+      "isoA3": "SVN",
+      "languageId": 201,
+      "language": "Slovenian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "QAT": {
+      "name": "Qatar",
+      "isoA3": "QAT",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "SAU": {
+      "name": "Saudi Arabia",
+      "isoA3": "SAU",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "BWA": {
+      "name": "Botswana",
+      "isoA3": "BWA",
+      "languageId": 225,
+      "language": "Tswana",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "ZWE": {
+      "name": "Zimbabwe",
+      "isoA3": "ZWE",
+      "languageId": 195,
+      "language": "Shona",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "PAK": {
+      "name": "Pakistan",
+      "isoA3": "PAK",
+      "languageId": 234,
+      "language": "Urdu",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia",
+      "note": "Urdu is selected as the national language; English and many regional languages are also used."
+    },
+    "BGR": {
+      "name": "Bulgaria",
+      "isoA3": "BGR",
+      "languageId": 33,
+      "language": "Bulgarian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "THA": {
+      "name": "Thailand",
+      "isoA3": "THA",
+      "languageId": 217,
+      "language": "Thai",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "SMR": {
+      "name": "San Marino",
+      "isoA3": "SMR",
+      "languageId": 98,
+      "language": "Italian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "HTI": {
+      "name": "Haiti",
+      "isoA3": "HTI",
+      "languageId": 80,
+      "language": "Haitian Creole",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "DOM": {
+      "name": "Dominican Republic",
+      "isoA3": "DOM",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "TCD": {
+      "name": "Chad",
+      "isoA3": "TCD",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "KWT": {
+      "name": "Kuwait",
+      "isoA3": "KWT",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "SLV": {
+      "name": "El Salvador",
+      "isoA3": "SLV",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "GTM": {
+      "name": "Guatemala",
+      "isoA3": "GTM",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "TLS": {
+      "name": "East Timor",
+      "isoA3": "TLS",
+      "languageId": 216,
+      "language": "Tetum",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "BRN": {
+      "name": "Brunei",
+      "isoA3": "BRN",
+      "languageId": 139,
+      "language": "Malay",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "MCO": {
+      "name": "Monaco",
+      "isoA3": "MCO",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "DZA": {
+      "name": "Algeria",
+      "isoA3": "DZA",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "MOZ": {
+      "name": "Mozambique",
+      "isoA3": "MOZ",
+      "languageId": 174,
+      "language": "Portuguese (Portugal)",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "SWZ": {
+      "name": "eSwatini",
+      "isoA3": "SWZ",
+      "languageId": 207,
+      "language": "Swati",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "BDI": {
+      "name": "Burundi",
+      "isoA3": "BDI",
+      "languageId": 181,
+      "language": "Rundi",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "RWA": {
+      "name": "Rwanda",
+      "isoA3": "RWA",
+      "languageId": 112,
+      "language": "Kinyarwanda",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "MMR": {
+      "name": "Myanmar",
+      "isoA3": "MMR",
+      "languageId": 155,
+      "language": "Myanmar (Burmese)",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "BGD": {
+      "name": "Bangladesh",
+      "isoA3": "BGD",
+      "languageId": 27,
+      "language": "Bengali",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "AND": {
+      "name": "Andorra",
+      "isoA3": "AND",
+      "languageId": 36,
+      "language": "Catalan",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "AFG": {
+      "name": "Afghanistan",
+      "isoA3": "AFG",
+      "languageId": 51,
+      "language": "Dari",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia",
+      "note": "Dari is selected; Pashto is also an official and widely spoken language."
+    },
+    "MNE": {
+      "name": "Montenegro",
+      "isoA3": "MNE",
+      "languageId": 191,
+      "language": "Serbian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "BIH": {
+      "name": "Bosnia and Herzegovina",
+      "isoA3": "BIH",
+      "languageId": 31,
+      "language": "Bosnian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "UGA": {
+      "name": "Uganda",
+      "isoA3": "UGA",
+      "languageId": 131,
+      "language": "Luganda",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Luganda is selected as a widely used language; English and Swahili have official status."
+    },
+    "USG": {
+      "name": "US Naval Base Guantanamo Bay",
+      "isoA3": null,
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Lease",
+      "continent": "North America"
+    },
+    "CUB": {
+      "name": "Cuba",
+      "isoA3": "CUB",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereignty",
+      "continent": "North America"
+    },
+    "HND": {
+      "name": "Honduras",
+      "isoA3": "HND",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "ECU": {
+      "name": "Ecuador",
+      "isoA3": "ECU",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "COL": {
+      "name": "Colombia",
+      "isoA3": "COL",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "PRY": {
+      "name": "Paraguay",
+      "isoA3": "PRY",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America",
+      "note": "Spanish is selected for whole-country rendering; Guarani is also official and widely spoken."
+    },
+    "BRI": {
+      "name": "Brazilian Island",
+      "isoA3": "BRA",
+      "languageId": 173,
+      "language": "Portuguese (Brazil)",
+      "assignment": "assigned",
+      "featureType": "Indeterminate",
+      "continent": "South America"
+    },
+    "PRT": {
+      "name": "Portugal",
+      "isoA3": "PRT",
+      "languageId": 174,
+      "language": "Portuguese (Portugal)",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "MDA": {
+      "name": "Moldova",
+      "isoA3": "MDA",
+      "languageId": 180,
+      "language": "Romanian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "TKM": {
+      "name": "Turkmenistan",
+      "isoA3": "TKM",
+      "languageId": 229,
+      "language": "Turkmen",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "JOR": {
+      "name": "Jordan",
+      "isoA3": "JOR",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "NPL": {
+      "name": "Nepal",
+      "isoA3": "NPL",
+      "languageId": 160,
+      "language": "Nepali",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "LSO": {
+      "name": "Lesotho",
+      "isoA3": "LSO",
+      "languageId": 192,
+      "language": "Sesotho",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "CMR": {
+      "name": "Cameroon",
+      "isoA3": "CMR",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "GAB": {
+      "name": "Gabon",
+      "isoA3": "GAB",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "NER": {
+      "name": "Niger",
+      "isoA3": "NER",
+      "languageId": 82,
+      "language": "Hausa",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "BFA": {
+      "name": "Burkina Faso",
+      "isoA3": "BFA",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "TGO": {
+      "name": "Togo",
+      "isoA3": "TGO",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "GHA": {
+      "name": "Ghana",
+      "isoA3": "GHA",
+      "languageId": 231,
+      "language": "Twi",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Twi is selected as a widely used Akan variety; English is the official language."
+    },
+    "GNB": {
+      "name": "Guinea-Bissau",
+      "isoA3": "GNB",
+      "languageId": 174,
+      "language": "Portuguese (Portugal)",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "GIB": {
+      "name": "Gibraltar",
+      "isoA3": "GIB",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Disputed",
+      "continent": "Europe"
+    },
+    "USA": {
+      "name": "United States of America",
+      "isoA3": "USA",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "North America",
+      "note": "English is selected as the predominant language for rendering; the United States has no federal official language."
+    },
+    "CAN": {
+      "name": "Canada",
+      "isoA3": "CAN",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America",
+      "note": "English is selected for whole-country rendering; French is also official and regionally concentrated."
+    },
+    "MEX": {
+      "name": "Mexico",
+      "isoA3": "MEX",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "BLZ": {
+      "name": "Belize",
+      "isoA3": "BLZ",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "PAN": {
+      "name": "Panama",
+      "isoA3": "PAN",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "VEN": {
+      "name": "Venezuela",
+      "isoA3": "VEN",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "South America"
+    },
+    "PNG": {
+      "name": "Papua New Guinea",
+      "isoA3": "PNG",
+      "languageId": 221,
+      "language": "Tok Pisin",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania",
+      "note": "Tok Pisin is selected as a major lingua franca; English and Hiri Motu are also used."
+    },
+    "EGY": {
+      "name": "Egypt",
+      "isoA3": "EGY",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "YEM": {
+      "name": "Yemen",
+      "isoA3": "YEM",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "MRT": {
+      "name": "Mauritania",
+      "isoA3": "MRT",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Arabic is selected; Hassaniya Arabic is widely spoken but is not a separate entry in the supplied list."
+    },
+    "GNQ": {
+      "name": "Equatorial Guinea",
+      "isoA3": "GNQ",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Spanish is selected; French and Portuguese also have official status."
+    },
+    "GMB": {
+      "name": "Gambia",
+      "isoA3": "GMB",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "HKG": {
+      "name": "Hong Kong S.A.R.",
+      "isoA3": "HKG",
+      "languageId": 35,
+      "language": "Cantonese",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Asia",
+      "note": "Cantonese is selected as the predominant spoken language; Chinese and English are official."
+    },
+    "VAT": {
+      "name": "Vatican",
+      "isoA3": "VAT",
+      "languageId": 98,
+      "language": "Italian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "CYN": {
+      "name": "Northern Cyprus",
+      "isoA3": null,
+      "languageId": 228,
+      "language": "Turkish",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "CNM": {
+      "name": "Cyprus No Mans Area",
+      "isoA3": null,
+      "languageId": null,
+      "language": null,
+      "assignment": "unassigned",
+      "featureType": "Indeterminate",
+      "continent": "Asia"
+    },
+    "KAS": {
+      "name": "Siachen Glacier",
+      "isoA3": null,
+      "languageId": null,
+      "language": null,
+      "assignment": "unassigned",
+      "featureType": "Indeterminate",
+      "continent": "Asia"
+    },
+    "KAB": {
+      "name": "Baykonur Cosmodrome",
+      "isoA3": "KAZ",
+      "languageId": 107,
+      "language": "Kazakh",
+      "assignment": "assigned",
+      "featureType": "Lease",
+      "continent": "Asia"
+    },
+    "WSB": {
+      "name": "Akrotiri Sovereign Base Area",
+      "isoA3": null,
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Asia"
+    },
+    "SPI": {
+      "name": "Southern Patagonian Ice Field",
+      "isoA3": null,
+      "languageId": null,
+      "language": null,
+      "assignment": "unassigned",
+      "featureType": "Indeterminate",
+      "continent": "South America"
+    },
+    "BRT": {
+      "name": "Bir Tawil",
+      "isoA3": null,
+      "languageId": null,
+      "language": null,
+      "assignment": "unassigned",
+      "featureType": "Indeterminate",
+      "continent": "Africa"
+    },
+    "ATA": {
+      "name": "Antarctica",
+      "isoA3": "ATA",
+      "languageId": null,
+      "language": null,
+      "assignment": "unassigned",
+      "featureType": "Indeterminate",
+      "continent": "Antarctica",
+      "note": "No language assigned: Antarctica has no permanent native population or single national language."
+    },
+    "AUS": {
+      "name": "Australia",
+      "isoA3": "AUS",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Oceania"
+    },
+    "GRL": {
+      "name": "Greenland",
+      "isoA3": "GRL",
+      "languageId": 103,
+      "language": "Kalaallisut",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "North America",
+      "note": "Kalaallisut is selected as the principal language; Danish is also used."
+    },
+    "FJI": {
+      "name": "Fiji",
+      "isoA3": "FJI",
+      "languageId": 64,
+      "language": "Fijian",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania",
+      "note": "Fijian is selected; English and Fiji Hindi are also used."
+    },
+    "NZL": {
+      "name": "New Zealand",
+      "isoA3": "NZL",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Oceania"
+    },
+    "NCL": {
+      "name": "New Caledonia",
+      "isoA3": "NCL",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania"
+    },
+    "MDG": {
+      "name": "Madagascar",
+      "isoA3": "MDG",
+      "languageId": 138,
+      "language": "Malagasy",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "PHL": {
+      "name": "Philippines",
+      "isoA3": "PHL",
+      "languageId": 65,
+      "language": "Filipino",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "LKA": {
+      "name": "Sri Lanka",
+      "isoA3": "LKA",
+      "languageId": 199,
+      "language": "Sinhala",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "CUW": {
+      "name": "Curaçao",
+      "isoA3": "CUW",
+      "languageId": 169,
+      "language": "Papiamento",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "North America"
+    },
+    "ABW": {
+      "name": "Aruba",
+      "isoA3": "ABW",
+      "languageId": 169,
+      "language": "Papiamento",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "North America"
+    },
+    "BHS": {
+      "name": "The Bahamas",
+      "isoA3": "BHS",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "TCA": {
+      "name": "Turks and Caicos Islands",
+      "isoA3": "TCA",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "TWN": {
+      "name": "Taiwan",
+      "isoA3": "TWN",
+      "languageId": 42,
+      "language": "Chinese (Traditional)",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia",
+      "note": "Traditional Chinese is selected as the written-language entry."
+    },
+    "JPN": {
+      "name": "Japan",
+      "isoA3": "JPN",
+      "languageId": 100,
+      "language": "Japanese",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "SPM": {
+      "name": "Saint Pierre and Miquelon",
+      "isoA3": "SPM",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "ISL": {
+      "name": "Iceland",
+      "isoA3": "ISL",
+      "languageId": 91,
+      "language": "Icelandic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "PCN": {
+      "name": "Pitcairn Islands",
+      "isoA3": "PCN",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania"
+    },
+    "PYF": {
+      "name": "French Polynesia",
+      "isoA3": "PYF",
+      "languageId": 209,
+      "language": "Tahitian",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania"
+    },
+    "ATF": {
+      "name": "French Southern and Antarctic Lands",
+      "isoA3": "ATF",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Seven seas (open ocean)"
+    },
+    "SYC": {
+      "name": "Seychelles",
+      "isoA3": "SYC",
+      "languageId": 193,
+      "language": "Seychellois Creole",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Seven seas (open ocean)"
+    },
+    "KIR": {
+      "name": "Kiribati",
+      "isoA3": "KIR",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania",
+      "note": "English is used as a fallback because Gilbertese/Kiribati is not in the supplied language list."
+    },
+    "MHL": {
+      "name": "Marshall Islands",
+      "isoA3": "MHL",
+      "languageId": 147,
+      "language": "Marshallese",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania"
+    },
+    "TTO": {
+      "name": "Trinidad and Tobago",
+      "isoA3": "TTO",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "GRD": {
+      "name": "Grenada",
+      "isoA3": "GRD",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "VCT": {
+      "name": "Saint Vincent and the Grenadines",
+      "isoA3": "VCT",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "BRB": {
+      "name": "Barbados",
+      "isoA3": "BRB",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "LCA": {
+      "name": "Saint Lucia",
+      "isoA3": "LCA",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "DMA": {
+      "name": "Dominica",
+      "isoA3": "DMA",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "UMI": {
+      "name": "United States Minor Outlying Islands",
+      "isoA3": "UMI",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "MSR": {
+      "name": "Montserrat",
+      "isoA3": "MSR",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "ATG": {
+      "name": "Antigua and Barbuda",
+      "isoA3": "ATG",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "KNA": {
+      "name": "Saint Kitts and Nevis",
+      "isoA3": "KNA",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America"
+    },
+    "VIR": {
+      "name": "United States Virgin Islands",
+      "isoA3": "VIR",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "BLM": {
+      "name": "Saint Barthelemy",
+      "isoA3": "BLM",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "PRI": {
+      "name": "Puerto Rico",
+      "isoA3": "PRI",
+      "languageId": 203,
+      "language": "Spanish",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "AIA": {
+      "name": "Anguilla",
+      "isoA3": "AIA",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "VGB": {
+      "name": "British Virgin Islands",
+      "isoA3": "VGB",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "JAM": {
+      "name": "Jamaica",
+      "isoA3": "JAM",
+      "languageId": 99,
+      "language": "Jamaican Patois",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "North America",
+      "note": "Jamaican Patois is selected as the common spoken language; English is the official language."
+    },
+    "CYM": {
+      "name": "Cayman Islands",
+      "isoA3": "CYM",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "BMU": {
+      "name": "Bermuda",
+      "isoA3": "BMU",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "North America"
+    },
+    "HMD": {
+      "name": "Heard Island and McDonald Islands",
+      "isoA3": "HMD",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Seven seas (open ocean)"
+    },
+    "SHN": {
+      "name": "Saint Helena",
+      "isoA3": "SHN",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Seven seas (open ocean)"
+    },
+    "MUS": {
+      "name": "Mauritius",
+      "isoA3": "MUS",
+      "languageId": 149,
+      "language": "Mauritian Creole",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Seven seas (open ocean)",
+      "note": "Mauritian Creole is selected as the predominant everyday language."
+    },
+    "COM": {
+      "name": "Comoros",
+      "isoA3": "COM",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Arabic is selected from the available list; Comorian is the principal everyday language but is not in the supplied list."
+    },
+    "STP": {
+      "name": "São Tomé and Principe",
+      "isoA3": "STP",
+      "languageId": 174,
+      "language": "Portuguese (Portugal)",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa"
+    },
+    "CPV": {
+      "name": "Cabo Verde",
+      "isoA3": "CPV",
+      "languageId": 174,
+      "language": "Portuguese (Portugal)",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Africa",
+      "note": "Portuguese is selected; Cape Verdean Creole is the predominant everyday language but is not in the supplied list."
+    },
+    "MLT": {
+      "name": "Malta",
+      "isoA3": "MLT",
+      "languageId": 142,
+      "language": "Maltese",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Europe"
+    },
+    "JEY": {
+      "name": "Jersey",
+      "isoA3": "JEY",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Europe"
+    },
+    "GGY": {
+      "name": "Guernsey",
+      "isoA3": "GGY",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Europe"
+    },
+    "IMN": {
+      "name": "Isle of Man",
+      "isoA3": "IMN",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Europe"
+    },
+    "ALD": {
+      "name": "Aland",
+      "isoA3": "ALA",
+      "languageId": 208,
+      "language": "Swedish",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Europe",
+      "note": "Swedish is selected as the official language."
+    },
+    "FRO": {
+      "name": "Faroe Islands",
+      "isoA3": "FRO",
+      "languageId": 63,
+      "language": "Faroese",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Europe",
+      "note": "Faroese is selected as the principal language; Danish is also used."
+    },
+    "IOA": {
+      "name": "Indian Ocean Territories",
+      "isoA3": "AUS",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Asia"
+    },
+    "IOT": {
+      "name": "British Indian Ocean Territory",
+      "isoA3": "IOT",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Disputed",
+      "continent": "Seven seas (open ocean)"
+    },
+    "SGP": {
+      "name": "Singapore",
+      "isoA3": "SGP",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "NFK": {
+      "name": "Norfolk Island",
+      "isoA3": "NFK",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania",
+      "note": "English is used as a fallback because Norfuk is not in the supplied language list."
+    },
+    "COK": {
+      "name": "Cook Islands",
+      "isoA3": "COK",
+      "languageId": 145,
+      "language": "Maori",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania",
+      "note": "Maori is used as the closest available list entry for Cook Islands Maori."
+    },
+    "TON": {
+      "name": "Tonga",
+      "isoA3": "TON",
+      "languageId": 222,
+      "language": "Tongan",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania"
+    },
+    "WLF": {
+      "name": "Wallis and Futuna",
+      "isoA3": "WLF",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania"
+    },
+    "WSM": {
+      "name": "Samoa",
+      "isoA3": "WSM",
+      "languageId": 184,
+      "language": "Samoan",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania"
+    },
+    "SLB": {
+      "name": "Solomon Islands",
+      "isoA3": "SLB",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania",
+      "note": "English is used as a fallback because Solomon Islands Pijin is not in the supplied list."
+    },
+    "TUV": {
+      "name": "Tuvalu",
+      "isoA3": "TUV",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania",
+      "note": "English is used as a fallback because Tuvaluan is not in the supplied language list."
+    },
+    "MDV": {
+      "name": "Maldives",
+      "isoA3": "MDV",
+      "languageId": 52,
+      "language": "Dhivehi",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Seven seas (open ocean)"
+    },
+    "NRU": {
+      "name": "Nauru",
+      "isoA3": "NRU",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania",
+      "note": "English is used as a fallback because Nauruan is not in the supplied language list."
+    },
+    "FSM": {
+      "name": "Federated States of Micronesia",
+      "isoA3": "FSM",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania",
+      "note": "English is used as a fallback because the major Micronesian languages are not in the supplied list."
+    },
+    "SGS": {
+      "name": "South Georgia and the Islands",
+      "isoA3": "SGS",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Seven seas (open ocean)"
+    },
+    "FLK": {
+      "name": "Falkland Islands",
+      "isoA3": "FLK",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Disputed",
+      "continent": "South America"
+    },
+    "VUT": {
+      "name": "Vanuatu",
+      "isoA3": "VUT",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania",
+      "note": "English is used as a fallback because Bislama is not in the supplied language list."
+    },
+    "NIU": {
+      "name": "Niue",
+      "isoA3": "NIU",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania",
+      "note": "English is used as a fallback because Niuean is not in the supplied language list."
+    },
+    "ASM": {
+      "name": "American Samoa",
+      "isoA3": "ASM",
+      "languageId": 184,
+      "language": "Samoan",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania",
+      "note": "Samoan is selected as a major local language; English is also official."
+    },
+    "PLW": {
+      "name": "Palau",
+      "isoA3": "PLW",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Oceania",
+      "note": "English is used as a fallback because Palauan is not in the supplied language list."
+    },
+    "GUM": {
+      "name": "Guam",
+      "isoA3": "GUM",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania"
+    },
+    "MNP": {
+      "name": "Northern Mariana Islands",
+      "isoA3": "MNP",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania"
+    },
+    "BHR": {
+      "name": "Bahrain",
+      "isoA3": "BHR",
+      "languageId": 9,
+      "language": "Arabic",
+      "assignment": "assigned",
+      "featureType": "Sovereign country",
+      "continent": "Asia"
+    },
+    "CSI": {
+      "name": "Coral Sea Islands",
+      "isoA3": "AUS",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania"
+    },
+    "PGA": {
+      "name": "Spratly Islands",
+      "isoA3": null,
+      "languageId": null,
+      "language": null,
+      "assignment": "unassigned",
+      "featureType": "Indeterminate",
+      "continent": "Asia"
+    },
+    "CLP": {
+      "name": "Clipperton Island",
+      "isoA3": "FRA",
+      "languageId": 68,
+      "language": "French",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Seven seas (open ocean)"
+    },
+    "MAC": {
+      "name": "Macao S.A.R",
+      "isoA3": "MAC",
+      "languageId": 35,
+      "language": "Cantonese",
+      "assignment": "assigned",
+      "featureType": "Country",
+      "continent": "Asia",
+      "note": "Cantonese is selected as a predominant spoken language; Chinese and Portuguese are official."
+    },
+    "ATC": {
+      "name": "Ashmore and Cartier Islands",
+      "isoA3": "AUS",
+      "languageId": 59,
+      "language": "English",
+      "assignment": "assigned",
+      "featureType": "Dependency",
+      "continent": "Oceania"
+    },
+    "BJN": {
+      "name": "Bajo Nuevo Bank (Petrel Is.)",
+      "isoA3": null,
+      "languageId": null,
+      "language": null,
+      "assignment": "unassigned",
+      "featureType": "Indeterminate",
+      "continent": "North America"
+    },
+    "SER": {
+      "name": "Serranilla Bank",
+      "isoA3": null,
+      "languageId": null,
+      "language": null,
+      "assignment": "unassigned",
+      "featureType": "Indeterminate",
+      "continent": "North America"
+    },
+    "SCR": {
+      "name": "Scarborough Reef",
+      "isoA3": null,
+      "languageId": null,
+      "language": null,
+      "assignment": "unassigned",
+      "featureType": "Indeterminate",
+      "continent": "Asia"
+    }
+  }
+}

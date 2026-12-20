@@ -1,0 +1,250 @@
+﻿id,phrase_language,matched_name,glottocode,family,feature_count,status
+1,Abkhaz,Abkhaz,abkh1244,Abkhaz-Adyge,1,MATCH_WITH_GEOGRAPHY
+2,Acehnese,Acehnese,achi1257,Austronesian,1,MATCH_WITH_GEOGRAPHY
+3,Acholi,,,,0,NO_EXACT_MATCH
+4,Afar,Afar,afar1241,Afro-Asiatic,1,MATCH_WITH_GEOGRAPHY
+5,Afrikaans,Afrikaans,afri1274,Indo-European,1,MATCH_WITH_GEOGRAPHY
+6,Albanian,,,,0,NO_EXACT_MATCH
+7,Alur,Alur,alur1250,Nilotic,1,MATCH_WITH_GEOGRAPHY
+8,Amharic,Amharic,amha1245,Afro-Asiatic,1,MATCH_WITH_GEOGRAPHY
+9,Arabic,,,,0,NO_EXACT_MATCH
+10,Armenian,,,,0,NO_EXACT_MATCH
+11,Assamese,Assamese,assa1263,Indo-European,1,MATCH_WITH_GEOGRAPHY
+12,Avar,Avar,avar1256,Nakh-Daghestanian,1,MATCH_WITH_GEOGRAPHY
+13,Awadhi,Awadhi,awad1243,Indo-European,1,MATCH_WITH_GEOGRAPHY
+14,Aymara,,,,0,NO_EXACT_MATCH
+15,Azerbaijani,,,,0,NO_EXACT_MATCH
+16,Balinese,Balinese,bali1278,Austronesian,1,MATCH_WITH_GEOGRAPHY
+17,Baluchi,,,,0,NO_EXACT_MATCH
+18,Bambara,Bambara,bamb1269,Mande,1,MATCH_WITH_GEOGRAPHY
+19,Baoulé,Baoulé,baou1238,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+20,Bashkir,Bashkir,bash1264,Turkic,1,MATCH_WITH_GEOGRAPHY
+21,Basque,Basque,basq1248,,1,MATCH_WITH_GEOGRAPHY
+22,Batak Karo,Batak Karo,bata1293,Austronesian,1,MATCH_WITH_GEOGRAPHY
+23,Batak Simalungun,Batak Simalungun,bata1288,Austronesian,1,MATCH_WITH_GEOGRAPHY
+24,Batak Toba,Batak Toba,bata1289,Austronesian,1,MATCH_WITH_GEOGRAPHY
+25,Belarusian,Belarusian,bela1254,Indo-European,1,MATCH_WITH_GEOGRAPHY
+26,Bemba,,,,0,NO_EXACT_MATCH
+27,Bengali,Bengali,beng1280,Indo-European,1,MATCH_WITH_GEOGRAPHY
+28,Betawi,Betawi,beta1252,Austronesian,1,MATCH_WITH_GEOGRAPHY
+29,Bhojpuri,Bhojpuri,bhoj1244,Indo-European,1,MATCH_WITH_GEOGRAPHY
+30,Bikol,,,,0,NO_EXACT_MATCH
+31,Bosnian,,,,0,NO_EXACT_MATCH
+32,Breton,Breton,bret1244,Indo-European,1,MATCH_WITH_GEOGRAPHY
+33,Bulgarian,Bulgarian,bulg1262,Indo-European,1,MATCH_WITH_GEOGRAPHY
+34,Buryat,,,,0,NO_EXACT_MATCH
+35,Cantonese,,,,0,NO_EXACT_MATCH
+36,Catalan,Catalan,stan1289,Indo-European,1,MATCH_WITH_GEOGRAPHY
+37,Cebuano,Cebuano,cebu1242,Austronesian,1,MATCH_WITH_GEOGRAPHY
+38,Chamorro,Chamorro,cham1312,Austronesian,1,MATCH_WITH_GEOGRAPHY
+39,Chechen,Chechen,chec1245,Nakh-Daghestanian,1,MATCH_WITH_GEOGRAPHY
+40,Chichewa,,,,0,NO_EXACT_MATCH
+41,Chinese (Simplified),,,,0,NO_EXACT_MATCH
+42,Chinese (Traditional),,,,0,NO_EXACT_MATCH
+43,Chuukese,Chuukese,chuu1238,Austronesian,1,MATCH_WITH_GEOGRAPHY
+44,Chuvash,Chuvash,chuv1255,Turkic,1,MATCH_WITH_GEOGRAPHY
+45,Corsican,,,,0,NO_EXACT_MATCH
+46,Crimean Tatar (Cyrillic),,,,0,NO_EXACT_MATCH
+47,Crimean Tatar (Latin),,,,0,NO_EXACT_MATCH
+48,Croatian,,,,0,NO_EXACT_MATCH
+49,Czech,Czech,czec1258,Indo-European,1,MATCH_WITH_GEOGRAPHY
+50,Danish,Danish,dani1285,Indo-European,1,MATCH_WITH_GEOGRAPHY
+51,Dari,Dari,dari1249,Indo-European,1,MATCH_WITH_GEOGRAPHY
+52,Dhivehi,,,,0,NO_EXACT_MATCH
+53,Dinka,,,,0,NO_EXACT_MATCH
+54,Dogri,Dogri,dogr1250,Indo-European,1,MATCH_WITH_GEOGRAPHY
+55,Dombe,,,,0,NO_EXACT_MATCH
+56,Dutch,Dutch,dutc1256,Indo-European,1,MATCH_WITH_GEOGRAPHY
+57,Dyula,Dyula,dyul1238,Mande,1,MATCH_WITH_GEOGRAPHY
+58,Dzongkha,Dzongkha,dzon1239,Sino-Tibetan,1,MATCH_WITH_GEOGRAPHY
+59,English,English,stan1293,Indo-European,1,MATCH_WITH_GEOGRAPHY
+60,Esperanto,,,,0,NO_EXACT_MATCH
+61,Estonian,Estonian,esto1258,Uralic,1,MATCH_WITH_GEOGRAPHY
+62,Ewe,Ewe,ewee1241,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+63,Faroese,Faroese,faro1244,Indo-European,1,MATCH_WITH_GEOGRAPHY
+64,Fijian,Fijian,fiji1243,Austronesian,1,MATCH_WITH_GEOGRAPHY
+65,Filipino,,,,0,NO_EXACT_MATCH
+66,Finnish,Finnish,finn1318,Uralic,1,MATCH_WITH_GEOGRAPHY
+67,Fon,Fon,fonn1241,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+68,French,French,stan1290,Indo-European,1,MATCH_WITH_GEOGRAPHY
+69,French (Canada),,,,0,NO_EXACT_MATCH
+70,Frisian,,,,0,NO_EXACT_MATCH
+71,Friulian,Friulian,friu1240,Indo-European,1,MATCH_WITH_GEOGRAPHY
+72,Fulani,,,,0,NO_EXACT_MATCH
+73,Ga,Ga,gaaa1244,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+74,Galician,,,,0,NO_EXACT_MATCH
+75,Georgian,Georgian,nucl1302,Kartvelian,1,MATCH_WITH_GEOGRAPHY
+76,German,German,stan1295,Indo-European,1,MATCH_WITH_GEOGRAPHY
+77,Greek,,,,0,NO_EXACT_MATCH
+78,Guarani,,,,0,NO_EXACT_MATCH
+79,Gujarati,Gujarati,guja1252,Indo-European,1,MATCH_WITH_GEOGRAPHY
+80,Haitian Creole,,,,0,NO_EXACT_MATCH
+81,Hakha Chin,,,,0,NO_EXACT_MATCH
+82,Hausa,Hausa,haus1257,Afro-Asiatic,1,MATCH_WITH_GEOGRAPHY
+83,Hawaiian,,,,0,NO_EXACT_MATCH
+84,Hebrew,,,,0,NO_EXACT_MATCH
+85,Hiligaynon,Hiligaynon,hili1240,Austronesian,1,MATCH_WITH_GEOGRAPHY
+86,Hindi,Hindi,hind1269,Indo-European,1,MATCH_WITH_GEOGRAPHY
+87,Hmong,,,,0,NO_EXACT_MATCH
+88,Hungarian,Hungarian,hung1274,Uralic,1,MATCH_WITH_GEOGRAPHY
+89,Hunsrik,,,,0,NO_EXACT_MATCH
+90,Iban,Iban,iban1264,Austronesian,1,MATCH_WITH_GEOGRAPHY
+91,Icelandic,Icelandic,icel1247,Indo-European,1,MATCH_WITH_GEOGRAPHY
+92,Igbo,Igbo,nucl1417,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+93,Ilocano,,,,0,NO_EXACT_MATCH
+94,Indonesian,,,,0,NO_EXACT_MATCH
+95,Inuktitut (Latin),,,,0,NO_EXACT_MATCH
+96,Inuktitut (Syllabics),,,,0,NO_EXACT_MATCH
+97,Irish,Irish,iris1253,Indo-European,1,MATCH_WITH_GEOGRAPHY
+98,Italian,Italian,ital1282,Indo-European,1,MATCH_WITH_GEOGRAPHY
+99,Jamaican Patois,,,,0,NO_EXACT_MATCH
+100,Japanese,Japanese,nucl1643,Japonic,1,MATCH_WITH_GEOGRAPHY
+101,Javanese,Javanese,java1254,Austronesian,1,MATCH_WITH_GEOGRAPHY
+102,Jingpo,,,,0,NO_EXACT_MATCH
+103,Kalaallisut,Kalaallisut,kala1399,Eskimo-Aleut,1,MATCH_WITH_GEOGRAPHY
+104,Kannada,Kannada,nucl1305,Dravidian,1,MATCH_WITH_GEOGRAPHY
+105,Kanuri,,,,0,NO_EXACT_MATCH
+106,Kapampangan,,,,0,NO_EXACT_MATCH
+107,Kazakh,Kazakh,kaza1248,Turkic,1,MATCH_WITH_GEOGRAPHY
+108,Khasi,Khasi,khas1269,Austroasiatic,1,MATCH_WITH_GEOGRAPHY
+109,Khmer,,,,0,NO_EXACT_MATCH
+110,Kiga,,,,0,NO_EXACT_MATCH
+111,Kikongo,,,,0,NO_EXACT_MATCH
+112,Kinyarwanda,Kinyarwanda,kiny1244,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+113,Kituba,,,,0,NO_EXACT_MATCH
+114,Kokborok,,,,0,NO_EXACT_MATCH
+115,Komi,,,,0,NO_EXACT_MATCH
+116,Konkani,,,,0,NO_EXACT_MATCH
+117,Korean,Korean,kore1280,Koreanic,1,MATCH_WITH_GEOGRAPHY
+118,Krio,,,,0,NO_EXACT_MATCH
+119,Kurdish (Kurmanji),,,,0,NO_EXACT_MATCH
+120,Kurdish (Sorani),,,,0,NO_EXACT_MATCH
+121,Kyrgyz,,,,0,NO_EXACT_MATCH
+122,Lao,Lao,laoo1244,Tai-Kadai,1,MATCH_WITH_GEOGRAPHY
+123,Latgalian,,,,0,NO_EXACT_MATCH
+124,Latin,,,,0,NO_EXACT_MATCH
+125,Latvian,Latvian,latv1249,Indo-European,1,MATCH_WITH_GEOGRAPHY
+126,Ligurian,,,,0,NO_EXACT_MATCH
+127,Limburgish,,,,0,NO_EXACT_MATCH
+128,Lingala,,,,0,NO_EXACT_MATCH
+129,Lithuanian,Lithuanian,lith1251,Indo-European,1,MATCH_WITH_GEOGRAPHY
+130,Lombard,,,,0,NO_EXACT_MATCH
+131,Luganda,,,,0,NO_EXACT_MATCH
+132,Luo,,,,0,NO_EXACT_MATCH
+133,Luxembourgish,,,,0,NO_EXACT_MATCH
+134,Macedonian,Macedonian,mace1250,Indo-European,1,MATCH_WITH_GEOGRAPHY
+135,Madurese,Madurese,nucl1460,Austronesian,1,MATCH_WITH_GEOGRAPHY
+136,Maithili,Maithili,mait1250,Indo-European,1,MATCH_WITH_GEOGRAPHY
+137,Makassar,,,,0,NO_EXACT_MATCH
+138,Malagasy,,,,0,NO_EXACT_MATCH
+139,Malay,,,,0,NO_EXACT_MATCH
+140,Malay (Jawi),,,,0,NO_EXACT_MATCH
+141,Malayalam,Malayalam,mala1464,Dravidian,1,MATCH_WITH_GEOGRAPHY
+142,Maltese,Maltese,malt1254,Afro-Asiatic,1,MATCH_WITH_GEOGRAPHY
+143,Mam,,,,0,NO_EXACT_MATCH
+144,Manx,,,,0,NO_EXACT_MATCH
+145,Maori,Maori,maor1246,Austronesian,1,MATCH_WITH_GEOGRAPHY
+146,Marathi,Marathi,mara1378,Indo-European,1,MATCH_WITH_GEOGRAPHY
+147,Marshallese,Marshallese,mars1254,Austronesian,1,MATCH_WITH_GEOGRAPHY
+148,Marwadi,,,,0,NO_EXACT_MATCH
+149,Mauritian Creole,,,,0,NO_EXACT_MATCH
+150,Meadow Mari,,,,0,NO_EXACT_MATCH
+151,Meiteilon (Manipuri),,,,0,NO_EXACT_MATCH
+152,Minang,,,,0,NO_EXACT_MATCH
+153,Mizo,Mizo,lush1249,Sino-Tibetan,1,MATCH_WITH_GEOGRAPHY
+154,Mongolian,,,,0,NO_EXACT_MATCH
+155,Myanmar (Burmese),,,,0,NO_EXACT_MATCH
+156,Nahuatl (Eastern Huasteca),,,,0,NO_EXACT_MATCH
+157,Ndau,Ndau,ndau1241,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+158,Ndebele (South),,,,0,NO_EXACT_MATCH
+159,Nepalbhasa (Newari),,,,0,NO_EXACT_MATCH
+160,Nepali,Nepali,nepa1254,Indo-European,1,MATCH_WITH_GEOGRAPHY
+161,NKo,,,,0,NO_EXACT_MATCH
+162,Norwegian,Norwegian,norw1258,Indo-European,1,MATCH_WITH_GEOGRAPHY
+163,Nuer,Nuer,nuer1246,Nilotic,1,MATCH_WITH_GEOGRAPHY
+164,Occitan,Occitan,occi1239,Indo-European,1,MATCH_WITH_GEOGRAPHY
+165,Odia (Oriya),,,,0,NO_EXACT_MATCH
+166,Oromo,,,,0,NO_EXACT_MATCH
+167,Ossetian,,,,0,NO_EXACT_MATCH
+168,Pangasinan,Pangasinan,pang1290,Austronesian,1,MATCH_WITH_GEOGRAPHY
+169,Papiamento,,,,0,NO_EXACT_MATCH
+170,Pashto,,,,0,NO_EXACT_MATCH
+171,Persian,,,,0,NO_EXACT_MATCH
+172,Polish,Polish,poli1260,Indo-European,1,MATCH_WITH_GEOGRAPHY
+173,Portuguese (Brazil),,,,0,NO_EXACT_MATCH
+174,Portuguese (Portugal),,,,0,NO_EXACT_MATCH
+175,Punjabi (Gurmukhi),,,,0,NO_EXACT_MATCH
+176,Punjabi (Shahmukhi),,,,0,NO_EXACT_MATCH
+177,Quechua,,,,0,NO_EXACT_MATCH
+178,Q'eqchi',Q'eqchi',kekc1242,Mayan,1,MATCH_WITH_GEOGRAPHY
+179,Romani,,,,0,NO_EXACT_MATCH
+180,Romanian,Romanian,roma1327,Indo-European,1,MATCH_WITH_GEOGRAPHY
+181,Rundi,Rundi,rund1242,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+182,Russian,Russian,russ1263,Indo-European,1,MATCH_WITH_GEOGRAPHY
+183,Sami (North),,,,0,NO_EXACT_MATCH
+184,Samoan,,,,0,NO_EXACT_MATCH
+185,Sango,,,,0,NO_EXACT_MATCH
+186,Sanskrit,,,,0,NO_EXACT_MATCH
+187,Santali (Latin),,,,0,NO_EXACT_MATCH
+188,Santali (Ol Chiki),,,,0,NO_EXACT_MATCH
+189,Scots Gaelic,,,,0,NO_EXACT_MATCH
+190,Sepedi,,,,0,NO_EXACT_MATCH
+191,Serbian,,,,0,NO_EXACT_MATCH
+192,Sesotho,,,,0,NO_EXACT_MATCH
+193,Seychellois Creole,,,,0,NO_EXACT_MATCH
+194,Shan,Shan,shan1277,Tai-Kadai,1,MATCH_WITH_GEOGRAPHY
+195,Shona,Shona,shon1251,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+196,Sicilian,,,,0,NO_EXACT_MATCH
+197,Silesian,,,,0,NO_EXACT_MATCH
+198,Sindhi,Sindhi,sind1272,Indo-European,1,MATCH_WITH_GEOGRAPHY
+199,Sinhala,Sinhala,sinh1246,Indo-European,1,MATCH_WITH_GEOGRAPHY
+200,Slovak,Slovak,slov1269,Indo-European,1,MATCH_WITH_GEOGRAPHY
+201,Slovenian,Slovenian,slov1268,Indo-European,1,MATCH_WITH_GEOGRAPHY
+202,Somali,Somali,soma1255,Afro-Asiatic,1,MATCH_WITH_GEOGRAPHY
+203,Spanish,Spanish,stan1288,Indo-European,1,MATCH_WITH_GEOGRAPHY
+204,Sundanese,Sundanese,sund1252,Austronesian,1,MATCH_WITH_GEOGRAPHY
+205,Susu,Susu,susu1250,Mande,1,MATCH_WITH_GEOGRAPHY
+206,Swahili,Swahili,swah1253,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+207,Swati,Swati,swat1243,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+208,Swedish,Swedish,swed1254,Indo-European,1,MATCH_WITH_GEOGRAPHY
+209,Tahitian,,,,0,NO_EXACT_MATCH
+210,Tajik,Tajik,taji1245,Indo-European,1,MATCH_WITH_GEOGRAPHY
+211,Tamazight,,,,0,NO_EXACT_MATCH
+212,Tamazight (Tifinagh),,,,0,NO_EXACT_MATCH
+213,Tamil,Tamil,tami1289,Dravidian,1,MATCH_WITH_GEOGRAPHY
+214,Tatar,Tatar,tata1255,Turkic,1,MATCH_WITH_GEOGRAPHY
+215,Telugu,Telugu,telu1262,Dravidian,1,MATCH_WITH_GEOGRAPHY
+216,Tetum,Tetum,tetu1245,Austronesian,1,MATCH_WITH_GEOGRAPHY
+217,Thai,Thai,thai1261,Tai-Kadai,1,MATCH_WITH_GEOGRAPHY
+218,Tibetan,Tibetan,tibe1272,Sino-Tibetan,1,MATCH_WITH_GEOGRAPHY
+219,Tigrinya,Tigrinya,tigr1271,Afro-Asiatic,1,MATCH_WITH_GEOGRAPHY
+220,Tiv,Tiv,tivv1240,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+221,Tok Pisin,,,,0,NO_EXACT_MATCH
+222,Tongan,,,,0,NO_EXACT_MATCH
+223,Tshiluba,,,,0,NO_EXACT_MATCH
+224,Tsonga,Tsonga,tson1249,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+225,Tswana,Tswana,tswa1253,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+226,Tulu,Tulu,tulu1258,Dravidian,1,MATCH_WITH_GEOGRAPHY
+227,Tumbuka,Tumbuka,tumb1250,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+228,Turkish,Turkish,nucl1301,Turkic,1,MATCH_WITH_GEOGRAPHY
+229,Turkmen,Turkmen,turk1304,Turkic,1,MATCH_WITH_GEOGRAPHY
+230,Tuvan,,,,0,NO_EXACT_MATCH
+231,Twi,,,,0,NO_EXACT_MATCH
+232,Udmurt,Udmurt,udmu1245,Uralic,1,MATCH_WITH_GEOGRAPHY
+233,Ukrainian,Ukrainian,ukra1253,Indo-European,1,MATCH_WITH_GEOGRAPHY
+234,Urdu,Urdu,urdu1245,Indo-European,1,MATCH_WITH_GEOGRAPHY
+235,Uyghur,,,,0,NO_EXACT_MATCH
+236,Uzbek,,,,0,NO_EXACT_MATCH
+237,Venda,Venda,vend1245,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+238,Venetian,,,,0,NO_EXACT_MATCH
+239,Vietnamese,Vietnamese,viet1252,Austroasiatic,1,MATCH_WITH_GEOGRAPHY
+240,Waray,,,,0,NO_EXACT_MATCH
+241,Welsh,Welsh,wels1247,Indo-European,1,MATCH_WITH_GEOGRAPHY
+242,Wolof,Wolof,nucl1347,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+243,Xhosa,Xhosa,xhos1239,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+244,Yakut,,,,0,NO_EXACT_MATCH
+245,Yiddish,,,,0,NO_EXACT_MATCH
+246,Yoruba,Yoruba,yoru1245,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
+247,Yucatec Maya,,,,0,NO_EXACT_MATCH
+248,Zapotec,,,,0,NO_EXACT_MATCH
+249,Zulu,Zulu,zulu1248,Atlantic-Congo,1,MATCH_WITH_GEOGRAPHY
