@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "purpose": "Language assignments for the 9 features left unassigned in source/country-language.json. These are rendering placeholders, not claims about who lives there. Edit freely.",
+    "rule": "Every languageId must exist in source/languages.json (the 249 phrases)."
+  },
+  "features": {
+    "CNM": { "languageId": 77,  "language": "Greek",      "note": "Cyprus buffer zone: follows Republic of Cyprus" },
+    "KAS": { "languageId": 86,  "language": "Hindi",      "note": "Siachen Glacier: placeholder" },
+    "SPI": { "languageId": 203, "language": "Spanish",    "note": "Southern Patagonian Ice Field: Chile/Argentina" },
+    "BRT": { "languageId": 9,   "language": "Arabic",     "note": "Bir Tawil: between Egypt and Sudan" },
+    "ATA": { "languageId": 59,  "language": "English",    "note": "Antarctica: placeholder, no native language" },
+    "PGA": { "languageId": 239, "language": "Vietnamese", "note": "Spratly Islands: placeholder (tiny, contested)" },
+    "BJN": { "languageId": 203, "language": "Spanish",    "note": "Bajo Nuevo Bank: placeholder" },
+    "SER": { "languageId": 203, "language": "Spanish",    "note": "Serranilla Bank: placeholder" },
+    "SCR": { "languageId": 65,  "language": "Filipino",   "note": "Scarborough Reef: placeholder" }
+  }
+}

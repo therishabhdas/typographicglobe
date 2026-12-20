@@ -1,0 +1,3 @@
+__pycache__/
+*.npy
+source/ne_10m_land.geojson
