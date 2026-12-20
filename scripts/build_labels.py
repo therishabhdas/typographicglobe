@@ -5,6 +5,10 @@ Layers, bottom to top:
   2. regional overrides from source/languages.geojson, only for the languages that
      have a glottocode match in output/language-audit.csv (i.e. one of the 249),
      smaller areas drawn on top of bigger ones, clipped to land
+  3. explicit regions from config/language-regions.json (glottocode aliases, hand-placed
+     circles, minimum footprint for tiny languages); these ignore the small-country
+     protection and are drawn on top of layer 2
+  4. retags (e.g. French -> French (Canada) inside Canada)
 Small gaps between countries are filled from the nearest country, but only on land
 (source/ne_10m_land.geojson) and only within --max-fill pixels.
 
@@ -13,11 +17,11 @@ Outputs
   output/land-labels.meta.json    size, id range, parameters
   output/preview/labels-preview.png   coloured preview
 """
-import argparse, csv, colorsys
+import argparse, csv, colorsys, math
 import numpy as np
 from PIL import Image, ImageDraw
 from scipy import ndimage
-from common import (SOURCE, OUTPUT, DEFAULT_WIDTH, load_json, save_json, load_phrases,
+from common import (SOURCE, CONFIG, OUTPUT, DEFAULT_WIDTH, load_json, save_json, load_phrases,
                     polygons_of, ring_area_deg2, draw_parts)
 
 Image.MAX_IMAGE_PIXELS = None
@@ -62,12 +66,36 @@ def land_layer(width, height):
     return rasterize([(v, e, h) for _, v, e, h in parts], width, height) > 0
 
 
-def region_layer(width, height, min_area):
-    with open(OUTPUT / "language-audit.csv", encoding="utf-8-sig") as f:
-        match = {r["glottocode"]: int(r["id"]) for r in csv.DictReader(f)
-                 if r["status"] == "MATCH_WITH_GEOGRAPHY"}
-    feats = load_json(SOURCE / "languages.geojson")["features"]
-    parts, dropped = [], {}
+def load_region_spec(phrases):
+    """Read config/language-regions.json; names are resolved to ids and validated."""
+    spec = load_json(CONFIG / "language-regions.json")
+    n2i = {p["lang"]: i for i, p in phrases.items()}
+
+    def lid(name):
+        if name not in n2i:
+            raise SystemExit(f"language-regions.json: '{name}' is not one of the 249 languages")
+        return n2i[name]
+
+    return {
+        "min_footprint_km": spec.get("min_footprint_km", 35),
+        "aliases": {code: lid(n) for n, codes in spec["aliases"].items() for code in codes},
+        "circles": [(lid(n), c[0], c[1], c[2]) for n, cs in spec["circles"].items() for c in cs],
+        "retag": [(r["country"], lid(r["from"]), lid(r["to"])) for r in spec.get("retag", [])],
+        "unplaced": {lid(n) for n in spec.get("unplaced", [])},
+    }
+
+
+def circle_ring(lon, lat, r_km, n=72):
+    """Closed ring approximating a circle of r_km, in lon/lat degrees."""
+    dlat = r_km / 111.2
+    dlon = r_km / (111.2 * max(math.cos(math.radians(lat)), 0.05))
+    return [[lon + dlon * math.cos(2 * math.pi * i / n),
+             max(-90.0, min(90.0, lat + dlat * math.sin(2 * math.pi * i / n)))] for i in range(n + 1)]
+
+
+def region_layer(feats, match, width, height, min_area):
+    """Automatic regions. Returns (raster, n_parts, drawn_language_ids, small_parts)."""
+    parts, small, drawn = [], [], set()
     for f in feats:
         lid = match.get(f["properties"].get("cldf:languageReference"))
         if lid is None:
@@ -75,11 +103,58 @@ def region_layer(width, height, min_area):
         for ext, holes in polygons_of(f["geometry"]):
             a = ring_area_deg2(ext)
             if a < min_area:
-                dropped[lid] = dropped.get(lid, 0) + 1
+                small.append((lid, ext))
                 continue
             parts.append((a, lid, ext, holes))
+            drawn.add(lid)
     parts.sort(key=lambda p: -p[0])  # smaller areas end up on top
-    return rasterize([(v, e, h) for _, v, e, h in parts], width, height), len(parts), dropped
+    raster = rasterize([(v, e, h) for _, v, e, h in parts], width, height)
+    return raster, len(parts), drawn, small
+
+
+def explicit_layer(spec, feats, drawn_auto, small_parts, width, height):
+    """Aliases + circles + minimum footprints. Returns (raster, n_parts)."""
+    parts = []
+    fp_km = spec["min_footprint_km"]
+    fp_area = ring_area_deg2(circle_ring(0, 0, fp_km))
+
+    def add_disc(lid, ext):
+        lon = sum(p[0] for p in ext) / len(ext)
+        lat = sum(p[1] for p in ext) / len(ext)
+        ring = circle_ring(lon, lat, fp_km)
+        parts.append((ring_area_deg2(ring), lid, ring, []))
+
+    for f in feats:  # glottocode aliases (polygons from the geography file)
+        lid = spec["aliases"].get(f["properties"].get("cldf:languageReference"))
+        if lid is None:
+            continue
+        for ext, holes in polygons_of(f["geometry"]):
+            a = ring_area_deg2(ext)
+            parts.append((a, lid, ext, holes))
+            if a < fp_area:
+                add_disc(lid, ext)
+
+    for lid, lon, lat, r in spec["circles"]:  # hand-placed circles
+        ring = circle_ring(lon, lat, max(r, fp_km))
+        parts.append((ring_area_deg2(ring), lid, ring, []))
+
+    placed = {lid for _, lid, _, _ in parts} | drawn_auto
+    for lid, ext in small_parts:  # matched languages whose polygons were too small to see
+        if lid not in placed:
+            add_disc(lid, ext)
+            placed.add(lid)
+
+    parts.sort(key=lambda p: -p[0])
+    return rasterize([(v, e, h) for _, v, e, h in parts], width, height), len(parts)
+
+
+def country_mask(adm0, width, height):
+    feats = load_json(SOURCE / "countries.geojson")["features"]
+    parts = []
+    for f in feats:
+        if f["properties"]["ADM0_A3"] == adm0:
+            parts += [(1, e, h) for e, h in polygons_of(f["geometry"])]
+    return rasterize(parts, width, height) > 0
 
 
 def preview(labels, path, scale=2):
@@ -123,15 +198,28 @@ def main():
     print(f"gap pixels filled: {int(fill.sum())}   land left unlabelled: {int((missing & ~fill).sum())}")
 
     final = base_filled
-    n_regions = 0
-    dropped = {}
+    n_regions = n_explicit = 0
     if not a.no_regions:
         print("regions...")
-        reg, n_regions, dropped = region_layer(W, H, a.min_region_area)
+        with open(OUTPUT / "language-audit.csv", encoding="utf-8-sig") as fh:
+            match = {r["glottocode"]: int(r["id"]) for r in csv.DictReader(fh)
+                     if r["status"] == "MATCH_WITH_GEOGRAPHY"}
+        feats = load_json(SOURCE / "languages.geojson")["features"]
+        spec = load_region_spec(phrases)
+        reg, n_regions, drawn, small = region_layer(feats, match, W, H, a.min_region_area)
         m = (reg > 0) & (base_filled > 0) & ~protect_layer(W, H, a.protect_area)
-        changed = m & (reg != base_filled)
-        print(f"region parts drawn: {n_regions}   pixels changed by regions: {int(changed.sum())}")
+        print(f"region parts drawn: {n_regions}   pixels changed by regions: {int((m & (reg != base_filled)).sum())}")
         final = np.where(m, reg, base_filled).astype(np.uint8)
+
+        exp, n_explicit = explicit_layer(spec, feats, drawn, small, W, H)
+        e = (exp > 0) & (final > 0)
+        print(f"explicit parts drawn: {n_explicit}   pixels changed by explicit regions: {int((e & (exp != final)).sum())}")
+        final = np.where(e, exp, final).astype(np.uint8)
+
+        for adm0, src, dst in spec["retag"]:
+            t = country_mask(adm0, W, H) & (final == src)
+            final[t] = dst
+            print(f"retag {adm0}: {int(t.sum())} px  {phrases[src]['lang']} -> {phrases[dst]['lang']}")
 
     (OUTPUT / "preview").mkdir(parents=True, exist_ok=True)
     Image.fromarray(final, mode="L").save(OUTPUT / "land-labels.png", optimize=True)
@@ -140,7 +228,7 @@ def main():
         "width": W, "height": H, "projection": "equirectangular, lon -180..180 left to right, lat 90..-90 top to bottom",
         "values": "0 = ocean; 1..249 = id from source/languages.json",
         "min_region_area_deg2": a.min_region_area, "protect_area_deg2": a.protect_area, "max_fill_px": a.max_fill,
-        "region_parts": n_regions, "regions_dropped_small": {str(k): v for k, v in dropped.items()},
+        "region_parts": n_regions, "explicit_parts": n_explicit,
     }, indent=2)
     print("wrote output/land-labels.png", (OUTPUT / "land-labels.png").stat().st_size // 1024, "KB")
 
