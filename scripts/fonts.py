@@ -120,3 +120,24 @@ def choose_fonts(phrases, fonts_dir=None):
             continue
         chosen[pid] = min(cands)[1]
     return chosen, missing
+
+
+
+def fonts_from_manifest(phrases):
+    """Use the subset Noto fonts written by build_fonts.py: {id: (file, 0, family)} or None if not built."""
+    from common import OUTPUT, load_json
+    mf = OUTPUT / "fonts" / "manifest.json"
+    if not mf.exists():
+        return None
+    m = load_json(mf)
+    chosen = {}
+    for lid in phrases:
+        info = m["languages"].get(str(lid))
+        if not info:
+            continue
+        for ext in (".ttf", ".otf"):
+            f = OUTPUT / "fonts" / "subset" / f"{info['family']}{ext}"
+            if f.exists():
+                chosen[lid] = (str(f), 0, info["family"])
+                break
+    return chosen

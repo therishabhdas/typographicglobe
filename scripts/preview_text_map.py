@@ -20,7 +20,7 @@ import argparse, math, time
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, features
 from common import OUTPUT, load_phrases
-from fonts import choose_fonts, is_rtl
+from fonts import choose_fonts, fonts_from_manifest, is_rtl
 
 Image.MAX_IMAGE_PIXELS = None
 
@@ -87,14 +87,27 @@ def render(labels, phrases, font_choice, row_px, glyph_ratio=0.9):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--row-px", type=int, default=12, help="row height in texture pixels (text size)")
-    ap.add_argument("--fonts-dir", default=None, help="folder of .ttf/.otf files (default: system fonts)")
+    ap.add_argument("--gamma", type=float, default=0.65,
+                    help="below 1 brightens thin strokes (anti-aliased edges); 1 = unchanged")
+    ap.add_argument("--fonts", choices=["auto", "noto", "system"], default="auto",
+                    help="noto = subset Noto fonts from build_fonts.py; system = whatever is installed; "
+                         "auto = noto if built, else system")
+    ap.add_argument("--fonts-dir", default=None, help="folder of .ttf/.otf files for --fonts system")
     ap.add_argument("--crop", type=float, nargs=4, metavar=("W", "S", "E", "N"))
     a = ap.parse_args()
 
     labels = np.array(Image.open(OUTPUT / "land-labels.png"))
     H, W = labels.shape
     phrases = load_phrases()
-    choice, missing = choose_fonts(phrases, a.fonts_dir)
+    choice = fonts_from_manifest(phrases) if a.fonts in ("auto", "noto") else None
+    if choice is None:
+        if a.fonts == "noto":
+            raise SystemExit("run build_fonts.py first")
+        print("using system fonts")
+        choice, missing = choose_fonts(phrases, a.fonts_dir)
+    else:
+        print("using subset Noto fonts")
+        missing = [i for i in phrases if i not in choice]
     if missing:
         print("no font covers:", sorted(phrases[i]["lang"] for i in missing))
 
@@ -102,8 +115,9 @@ def main():
     alpha, skipped = render(labels, phrases, choice, a.row_px)
     print(f"rendered {W}x{H} in {time.time() - t:.0f}s, {len(skipped)} languages skipped (no font)")
 
+    lut = (255.0 * (np.arange(256) / 255.0) ** a.gamma).astype(np.uint8)
     bg = Image.new("RGB", (W, H), (8, 10, 16))
-    full = Image.composite(Image.new("RGB", (W, H), (235, 238, 245)), bg, Image.fromarray(alpha))
+    full = Image.composite(Image.new("RGB", (W, H), (255, 255, 255)), bg, Image.fromarray(lut[alpha]))
     (OUTPUT / "preview").mkdir(parents=True, exist_ok=True)
     full.save(OUTPUT / "preview" / "text-map.png")
     full.resize((2048, 1024), Image.LANCZOS).save(OUTPUT / "preview" / "text-map-small.png")

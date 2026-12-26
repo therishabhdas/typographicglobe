@@ -1,0 +1,1961 @@
+{
+ "note": "families are subset to the characters the 249 phrases use; load the woff2 files with @font-face",
+ "total_bytes": 116936,
+ "families": {
+  "NotoSans": {
+   "file": "NotoSans.woff2",
+   "bytes": 12184,
+   "codepoints": 144,
+   "languages": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    12,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    28,
+    30,
+    31,
+    32,
+    33,
+    34,
+    36,
+    37,
+    38,
+    39,
+    40,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    53,
+    55,
+    56,
+    57,
+    59,
+    60,
+    61,
+    62,
+    63,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    76,
+    77,
+    78,
+    80,
+    81,
+    82,
+    83,
+    85,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    97,
+    98,
+    99,
+    101,
+    102,
+    103,
+    105,
+    106,
+    107,
+    108,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    118,
+    119,
+    121,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    132,
+    133,
+    134,
+    135,
+    137,
+    138,
+    139,
+    142,
+    143,
+    144,
+    145,
+    147,
+    149,
+    150,
+    152,
+    153,
+    154,
+    156,
+    157,
+    158,
+    162,
+    163,
+    164,
+    166,
+    167,
+    168,
+    169,
+    172,
+    173,
+    174,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    187,
+    189,
+    190,
+    191,
+    192,
+    193,
+    195,
+    196,
+    197,
+    200,
+    201,
+    202,
+    203,
+    204,
+    205,
+    206,
+    207,
+    208,
+    209,
+    210,
+    211,
+    214,
+    216,
+    220,
+    221,
+    222,
+    223,
+    224,
+    225,
+    227,
+    228,
+    229,
+    230,
+    231,
+    232,
+    233,
+    236,
+    237,
+    238,
+    239,
+    240,
+    241,
+    242,
+    243,
+    244,
+    246,
+    247,
+    248,
+    249
+   ]
+  },
+  "NotoSansArabic": {
+   "file": "NotoSansArabic.woff2",
+   "bytes": 6656,
+   "codepoints": 33,
+   "languages": [
+    9,
+    17,
+    51,
+    120,
+    140,
+    170,
+    171,
+    176,
+    198,
+    234,
+    235
+   ]
+  },
+  "NotoSansArmenian": {
+   "file": "NotoSansArmenian.woff2",
+   "bytes": 1144,
+   "codepoints": 11,
+   "languages": [
+    10
+   ]
+  },
+  "NotoSansBengali": {
+   "file": "NotoSansBengali.woff2",
+   "bytes": 13536,
+   "codepoints": 25,
+   "languages": [
+    11,
+    27,
+    151
+   ]
+  },
+  "NotoSansCanadianAboriginal": {
+   "file": "NotoSansCanadianAboriginal.woff2",
+   "bytes": 800,
+   "codepoints": 7,
+   "languages": [
+    96
+   ]
+  },
+  "NotoSansDevanagari": {
+   "file": "NotoSansDevanagari.woff2",
+   "bytes": 15432,
+   "codepoints": 32,
+   "languages": [
+    13,
+    29,
+    54,
+    86,
+    116,
+    136,
+    146,
+    148,
+    159,
+    160,
+    186
+   ]
+  },
+  "NotoSansEthiopic": {
+   "file": "NotoSansEthiopic.woff2",
+   "bytes": 1580,
+   "codepoints": 12,
+   "languages": [
+    8,
+    219
+   ]
+  },
+  "NotoSansGeorgian": {
+   "file": "NotoSansGeorgian.woff2",
+   "bytes": 1728,
+   "codepoints": 8,
+   "languages": [
+    75
+   ]
+  },
+  "NotoSansGujarati": {
+   "file": "NotoSansGujarati.woff2",
+   "bytes": 4132,
+   "codepoints": 13,
+   "languages": [
+    79
+   ]
+  },
+  "NotoSansGurmukhi": {
+   "file": "NotoSansGurmukhi.woff2",
+   "bytes": 1636,
+   "codepoints": 16,
+   "languages": [
+    175
+   ]
+  },
+  "NotoSansHebrew": {
+   "file": "NotoSansHebrew.woff2",
+   "bytes": 1180,
+   "codepoints": 12,
+   "languages": [
+    84,
+    245
+   ]
+  },
+  "NotoSansJP": {
+   "file": "NotoSansJP.woff2",
+   "bytes": 2056,
+   "codepoints": 5,
+   "languages": [
+    100
+   ]
+  },
+  "NotoSansKR": {
+   "file": "NotoSansKR.woff2",
+   "bytes": 1344,
+   "codepoints": 4,
+   "languages": [
+    117
+   ]
+  },
+  "NotoSansKannada": {
+   "file": "NotoSansKannada.woff2",
+   "bytes": 14632,
+   "codepoints": 17,
+   "languages": [
+    104,
+    226
+   ]
+  },
+  "NotoSansKhmer": {
+   "file": "NotoSansKhmer.woff2",
+   "bytes": 3164,
+   "codepoints": 14,
+   "languages": [
+    109
+   ]
+  },
+  "NotoSansLao": {
+   "file": "NotoSansLao.woff2",
+   "bytes": 1680,
+   "codepoints": 12,
+   "languages": [
+    122
+   ]
+  },
+  "NotoSansMalayalam": {
+   "file": "NotoSansMalayalam.woff2",
+   "bytes": 2928,
+   "codepoints": 13,
+   "languages": [
+    141
+   ]
+  },
+  "NotoSansMyanmar": {
+   "file": "NotoSansMyanmar.woff2",
+   "bytes": 1856,
+   "codepoints": 18,
+   "languages": [
+    155,
+    194
+   ]
+  },
+  "NotoSansNKo": {
+   "file": "NotoSansNKo.woff2",
+   "bytes": 1496,
+   "codepoints": 11,
+   "languages": [
+    161
+   ]
+  },
+  "NotoSansOlChiki": {
+   "file": "NotoSansOlChiki.woff2",
+   "bytes": 1508,
+   "codepoints": 14,
+   "languages": [
+    188
+   ]
+  },
+  "NotoSansOriya": {
+   "file": "NotoSansOriya.woff2",
+   "bytes": 2508,
+   "codepoints": 11,
+   "languages": [
+    165
+   ]
+  },
+  "NotoSansSC": {
+   "file": "NotoSansSC.woff2",
+   "bytes": 1928,
+   "codepoints": 5,
+   "languages": [
+    35,
+    41
+   ]
+  },
+  "NotoSansSinhala": {
+   "file": "NotoSansSinhala.woff2",
+   "bytes": 2396,
+   "codepoints": 11,
+   "languages": [
+    199
+   ]
+  },
+  "NotoSansTC": {
+   "file": "NotoSansTC.woff2",
+   "bytes": 1696,
+   "codepoints": 4,
+   "languages": [
+    42
+   ]
+  },
+  "NotoSansTamil": {
+   "file": "NotoSansTamil.woff2",
+   "bytes": 2200,
+   "codepoints": 13,
+   "languages": [
+    213
+   ]
+  },
+  "NotoSansTelugu": {
+   "file": "NotoSansTelugu.woff2",
+   "bytes": 4852,
+   "codepoints": 12,
+   "languages": [
+    215
+   ]
+  },
+  "NotoSansThaana": {
+   "file": "NotoSansThaana.woff2",
+   "bytes": 1708,
+   "codepoints": 16,
+   "languages": [
+    52
+   ]
+  },
+  "NotoSansThai": {
+   "file": "NotoSansThai.woff2",
+   "bytes": 1512,
+   "codepoints": 9,
+   "languages": [
+    217
+   ]
+  },
+  "NotoSansTifinagh": {
+   "file": "NotoSansTifinagh.woff2",
+   "bytes": 1052,
+   "codepoints": 7,
+   "languages": [
+    212
+   ]
+  },
+  "NotoSerifTibetan": {
+   "file": "NotoSerifTibetan.woff2",
+   "bytes": 6412,
+   "codepoints": 13,
+   "languages": [
+    58,
+    218
+   ]
+  }
+ },
+ "languages": {
+  "1": {
+   "lang": "Abkhaz",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "2": {
+   "lang": "Acehnese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "3": {
+   "lang": "Acholi",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "4": {
+   "lang": "Afar",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "5": {
+   "lang": "Afrikaans",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "6": {
+   "lang": "Albanian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "7": {
+   "lang": "Alur",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "8": {
+   "lang": "Amharic",
+   "script": "Ethi",
+   "family": "NotoSansEthiopic",
+   "rtl": false
+  },
+  "9": {
+   "lang": "Arabic",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "10": {
+   "lang": "Armenian",
+   "script": "Armn",
+   "family": "NotoSansArmenian",
+   "rtl": false
+  },
+  "11": {
+   "lang": "Assamese",
+   "script": "Beng",
+   "family": "NotoSansBengali",
+   "rtl": false
+  },
+  "12": {
+   "lang": "Avar",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "13": {
+   "lang": "Awadhi",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "14": {
+   "lang": "Aymara",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "15": {
+   "lang": "Azerbaijani",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "16": {
+   "lang": "Balinese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "17": {
+   "lang": "Baluchi",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "18": {
+   "lang": "Bambara",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "19": {
+   "lang": "Baoulé",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "20": {
+   "lang": "Bashkir",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "21": {
+   "lang": "Basque",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "22": {
+   "lang": "Batak Karo",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "23": {
+   "lang": "Batak Simalungun",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "24": {
+   "lang": "Batak Toba",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "25": {
+   "lang": "Belarusian",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "26": {
+   "lang": "Bemba",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "27": {
+   "lang": "Bengali",
+   "script": "Beng",
+   "family": "NotoSansBengali",
+   "rtl": false
+  },
+  "28": {
+   "lang": "Betawi",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "29": {
+   "lang": "Bhojpuri",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "30": {
+   "lang": "Bikol",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "31": {
+   "lang": "Bosnian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "32": {
+   "lang": "Breton",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "33": {
+   "lang": "Bulgarian",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "34": {
+   "lang": "Buryat",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "35": {
+   "lang": "Cantonese",
+   "script": "Hani",
+   "family": "NotoSansSC",
+   "rtl": false
+  },
+  "36": {
+   "lang": "Catalan",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "37": {
+   "lang": "Cebuano",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "38": {
+   "lang": "Chamorro",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "39": {
+   "lang": "Chechen",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "40": {
+   "lang": "Chichewa",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "41": {
+   "lang": "Chinese (Simplified)",
+   "script": "Hani",
+   "family": "NotoSansSC",
+   "rtl": false
+  },
+  "42": {
+   "lang": "Chinese (Traditional)",
+   "script": "Hani",
+   "family": "NotoSansTC",
+   "rtl": false
+  },
+  "43": {
+   "lang": "Chuukese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "44": {
+   "lang": "Chuvash",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "45": {
+   "lang": "Corsican",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "46": {
+   "lang": "Crimean Tatar (Cyrillic)",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "47": {
+   "lang": "Crimean Tatar (Latin)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "48": {
+   "lang": "Croatian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "49": {
+   "lang": "Czech",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "50": {
+   "lang": "Danish",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "51": {
+   "lang": "Dari",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "52": {
+   "lang": "Dhivehi",
+   "script": "Thaa",
+   "family": "NotoSansThaana",
+   "rtl": true
+  },
+  "53": {
+   "lang": "Dinka",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "54": {
+   "lang": "Dogri",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "55": {
+   "lang": "Dombe",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "56": {
+   "lang": "Dutch",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "57": {
+   "lang": "Dyula",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "58": {
+   "lang": "Dzongkha",
+   "script": "Tibt",
+   "family": "NotoSerifTibetan",
+   "rtl": false
+  },
+  "59": {
+   "lang": "English",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "60": {
+   "lang": "Esperanto",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "61": {
+   "lang": "Estonian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "62": {
+   "lang": "Ewe",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "63": {
+   "lang": "Faroese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "64": {
+   "lang": "Fijian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "65": {
+   "lang": "Filipino",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "66": {
+   "lang": "Finnish",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "67": {
+   "lang": "Fon",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "68": {
+   "lang": "French",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "69": {
+   "lang": "French (Canada)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "70": {
+   "lang": "Frisian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "71": {
+   "lang": "Friulian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "72": {
+   "lang": "Fulani",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "73": {
+   "lang": "Ga",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "74": {
+   "lang": "Galician",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "75": {
+   "lang": "Georgian",
+   "script": "Geor",
+   "family": "NotoSansGeorgian",
+   "rtl": false
+  },
+  "76": {
+   "lang": "German",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "77": {
+   "lang": "Greek",
+   "script": "Grek",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "78": {
+   "lang": "Guarani",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "79": {
+   "lang": "Gujarati",
+   "script": "Gujr",
+   "family": "NotoSansGujarati",
+   "rtl": false
+  },
+  "80": {
+   "lang": "Haitian Creole",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "81": {
+   "lang": "Hakha Chin",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "82": {
+   "lang": "Hausa",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "83": {
+   "lang": "Hawaiian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "84": {
+   "lang": "Hebrew",
+   "script": "Hebr",
+   "family": "NotoSansHebrew",
+   "rtl": true
+  },
+  "85": {
+   "lang": "Hiligaynon",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "86": {
+   "lang": "Hindi",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "87": {
+   "lang": "Hmong",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "88": {
+   "lang": "Hungarian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "89": {
+   "lang": "Hunsrik",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "90": {
+   "lang": "Iban",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "91": {
+   "lang": "Icelandic",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "92": {
+   "lang": "Igbo",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "93": {
+   "lang": "Ilocano",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "94": {
+   "lang": "Indonesian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "95": {
+   "lang": "Inuktitut (Latin)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "96": {
+   "lang": "Inuktitut (Syllabics)",
+   "script": "Cans",
+   "family": "NotoSansCanadianAboriginal",
+   "rtl": false
+  },
+  "97": {
+   "lang": "Irish",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "98": {
+   "lang": "Italian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "99": {
+   "lang": "Jamaican Patois",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "100": {
+   "lang": "Japanese",
+   "script": "Hira",
+   "family": "NotoSansJP",
+   "rtl": false
+  },
+  "101": {
+   "lang": "Javanese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "102": {
+   "lang": "Jingpo",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "103": {
+   "lang": "Kalaallisut",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "104": {
+   "lang": "Kannada",
+   "script": "Knda",
+   "family": "NotoSansKannada",
+   "rtl": false
+  },
+  "105": {
+   "lang": "Kanuri",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "106": {
+   "lang": "Kapampangan",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "107": {
+   "lang": "Kazakh",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "108": {
+   "lang": "Khasi",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "109": {
+   "lang": "Khmer",
+   "script": "Khmr",
+   "family": "NotoSansKhmer",
+   "rtl": false
+  },
+  "110": {
+   "lang": "Kiga",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "111": {
+   "lang": "Kikongo",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "112": {
+   "lang": "Kinyarwanda",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "113": {
+   "lang": "Kituba",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "114": {
+   "lang": "Kokborok",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "115": {
+   "lang": "Komi",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "116": {
+   "lang": "Konkani",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "117": {
+   "lang": "Korean",
+   "script": "Hang",
+   "family": "NotoSansKR",
+   "rtl": false
+  },
+  "118": {
+   "lang": "Krio",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "119": {
+   "lang": "Kurdish (Kurmanji)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "120": {
+   "lang": "Kurdish (Sorani)",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "121": {
+   "lang": "Kyrgyz",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "122": {
+   "lang": "Lao",
+   "script": "Laoo",
+   "family": "NotoSansLao",
+   "rtl": false
+  },
+  "123": {
+   "lang": "Latgalian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "124": {
+   "lang": "Latin",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "125": {
+   "lang": "Latvian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "126": {
+   "lang": "Ligurian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "127": {
+   "lang": "Limburgish",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "128": {
+   "lang": "Lingala",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "129": {
+   "lang": "Lithuanian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "130": {
+   "lang": "Lombard",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "131": {
+   "lang": "Luganda",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "132": {
+   "lang": "Luo",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "133": {
+   "lang": "Luxembourgish",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "134": {
+   "lang": "Macedonian",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "135": {
+   "lang": "Madurese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "136": {
+   "lang": "Maithili",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "137": {
+   "lang": "Makassar",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "138": {
+   "lang": "Malagasy",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "139": {
+   "lang": "Malay",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "140": {
+   "lang": "Malay (Jawi)",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "141": {
+   "lang": "Malayalam",
+   "script": "Mlym",
+   "family": "NotoSansMalayalam",
+   "rtl": false
+  },
+  "142": {
+   "lang": "Maltese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "143": {
+   "lang": "Mam",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "144": {
+   "lang": "Manx",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "145": {
+   "lang": "Maori",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "146": {
+   "lang": "Marathi",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "147": {
+   "lang": "Marshallese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "148": {
+   "lang": "Marwadi",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "149": {
+   "lang": "Mauritian Creole",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "150": {
+   "lang": "Meadow Mari",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "151": {
+   "lang": "Meiteilon (Manipuri)",
+   "script": "Beng",
+   "family": "NotoSansBengali",
+   "rtl": false
+  },
+  "152": {
+   "lang": "Minang",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "153": {
+   "lang": "Mizo",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "154": {
+   "lang": "Mongolian",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "155": {
+   "lang": "Myanmar (Burmese)",
+   "script": "Mymr",
+   "family": "NotoSansMyanmar",
+   "rtl": false
+  },
+  "156": {
+   "lang": "Nahuatl (Eastern Huasteca)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "157": {
+   "lang": "Ndau",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "158": {
+   "lang": "Ndebele (South)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "159": {
+   "lang": "Nepalbhasa (Newari)",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "160": {
+   "lang": "Nepali",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "161": {
+   "lang": "NKo",
+   "script": "Nkoo",
+   "family": "NotoSansNKo",
+   "rtl": true
+  },
+  "162": {
+   "lang": "Norwegian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "163": {
+   "lang": "Nuer",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "164": {
+   "lang": "Occitan",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "165": {
+   "lang": "Odia (Oriya)",
+   "script": "Orya",
+   "family": "NotoSansOriya",
+   "rtl": false
+  },
+  "166": {
+   "lang": "Oromo",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "167": {
+   "lang": "Ossetian",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "168": {
+   "lang": "Pangasinan",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "169": {
+   "lang": "Papiamento",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "170": {
+   "lang": "Pashto",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "171": {
+   "lang": "Persian",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "172": {
+   "lang": "Polish",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "173": {
+   "lang": "Portuguese (Brazil)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "174": {
+   "lang": "Portuguese (Portugal)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "175": {
+   "lang": "Punjabi (Gurmukhi)",
+   "script": "Guru",
+   "family": "NotoSansGurmukhi",
+   "rtl": false
+  },
+  "176": {
+   "lang": "Punjabi (Shahmukhi)",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "177": {
+   "lang": "Quechua",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "178": {
+   "lang": "Q'eqchi'",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "179": {
+   "lang": "Romani",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "180": {
+   "lang": "Romanian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "181": {
+   "lang": "Rundi",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "182": {
+   "lang": "Russian",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "183": {
+   "lang": "Sami (North)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "184": {
+   "lang": "Samoan",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "185": {
+   "lang": "Sango",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "186": {
+   "lang": "Sanskrit",
+   "script": "Deva",
+   "family": "NotoSansDevanagari",
+   "rtl": false
+  },
+  "187": {
+   "lang": "Santali (Latin)",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "188": {
+   "lang": "Santali (Ol Chiki)",
+   "script": "Olck",
+   "family": "NotoSansOlChiki",
+   "rtl": false
+  },
+  "189": {
+   "lang": "Scots Gaelic",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "190": {
+   "lang": "Sepedi",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "191": {
+   "lang": "Serbian",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "192": {
+   "lang": "Sesotho",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "193": {
+   "lang": "Seychellois Creole",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "194": {
+   "lang": "Shan",
+   "script": "Mymr",
+   "family": "NotoSansMyanmar",
+   "rtl": false
+  },
+  "195": {
+   "lang": "Shona",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "196": {
+   "lang": "Sicilian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "197": {
+   "lang": "Silesian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "198": {
+   "lang": "Sindhi",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "199": {
+   "lang": "Sinhala",
+   "script": "Sinh",
+   "family": "NotoSansSinhala",
+   "rtl": false
+  },
+  "200": {
+   "lang": "Slovak",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "201": {
+   "lang": "Slovenian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "202": {
+   "lang": "Somali",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "203": {
+   "lang": "Spanish",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "204": {
+   "lang": "Sundanese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "205": {
+   "lang": "Susu",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "206": {
+   "lang": "Swahili",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "207": {
+   "lang": "Swati",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "208": {
+   "lang": "Swedish",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "209": {
+   "lang": "Tahitian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "210": {
+   "lang": "Tajik",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "211": {
+   "lang": "Tamazight",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "212": {
+   "lang": "Tamazight (Tifinagh)",
+   "script": "Tfng",
+   "family": "NotoSansTifinagh",
+   "rtl": false
+  },
+  "213": {
+   "lang": "Tamil",
+   "script": "Taml",
+   "family": "NotoSansTamil",
+   "rtl": false
+  },
+  "214": {
+   "lang": "Tatar",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "215": {
+   "lang": "Telugu",
+   "script": "Telu",
+   "family": "NotoSansTelugu",
+   "rtl": false
+  },
+  "216": {
+   "lang": "Tetum",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "217": {
+   "lang": "Thai",
+   "script": "Thai",
+   "family": "NotoSansThai",
+   "rtl": false
+  },
+  "218": {
+   "lang": "Tibetan",
+   "script": "Tibt",
+   "family": "NotoSerifTibetan",
+   "rtl": false
+  },
+  "219": {
+   "lang": "Tigrinya",
+   "script": "Ethi",
+   "family": "NotoSansEthiopic",
+   "rtl": false
+  },
+  "220": {
+   "lang": "Tiv",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "221": {
+   "lang": "Tok Pisin",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "222": {
+   "lang": "Tongan",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "223": {
+   "lang": "Tshiluba",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "224": {
+   "lang": "Tsonga",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "225": {
+   "lang": "Tswana",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "226": {
+   "lang": "Tulu",
+   "script": "Knda",
+   "family": "NotoSansKannada",
+   "rtl": false
+  },
+  "227": {
+   "lang": "Tumbuka",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "228": {
+   "lang": "Turkish",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "229": {
+   "lang": "Turkmen",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "230": {
+   "lang": "Tuvan",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "231": {
+   "lang": "Twi",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "232": {
+   "lang": "Udmurt",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "233": {
+   "lang": "Ukrainian",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "234": {
+   "lang": "Urdu",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "235": {
+   "lang": "Uyghur",
+   "script": "Arab",
+   "family": "NotoSansArabic",
+   "rtl": true
+  },
+  "236": {
+   "lang": "Uzbek",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "237": {
+   "lang": "Venda",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "238": {
+   "lang": "Venetian",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "239": {
+   "lang": "Vietnamese",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "240": {
+   "lang": "Waray",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "241": {
+   "lang": "Welsh",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "242": {
+   "lang": "Wolof",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "243": {
+   "lang": "Xhosa",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "244": {
+   "lang": "Yakut",
+   "script": "Cyrl",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "245": {
+   "lang": "Yiddish",
+   "script": "Hebr",
+   "family": "NotoSansHebrew",
+   "rtl": true
+  },
+  "246": {
+   "lang": "Yoruba",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "247": {
+   "lang": "Yucatec Maya",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "248": {
+   "lang": "Zapotec",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  },
+  "249": {
+   "lang": "Zulu",
+   "script": "Latn",
+   "family": "NotoSans",
+   "rtl": false
+  }
+ }
+}
